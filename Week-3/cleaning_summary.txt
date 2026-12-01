@@ -1,0 +1,11 @@
+WEEK 3 DATA CLEANING SUMMARY
+Original rows: 10000
+Duplicate rows removed: 557
+Final rows: 9443
+Missing brand after cleaning: 0
+Missing category after cleaning: 0
+Missing user sessions retained: 7
+Zero-price records flagged: 10
+Potential price outliers flagged: 1118
+IQR lower limit: -5.4399999999999995
+IQR upper limit: 13.68
